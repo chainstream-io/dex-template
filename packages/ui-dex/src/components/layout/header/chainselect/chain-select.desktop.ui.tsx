@@ -86,7 +86,7 @@ export function ChainSelectDesktopUI({
                   : "w-8 h-8",
               )}
             />
-            {getChainDisplayName(chain)}
+            {getChainDisplayName(it)}
           </div>
         ))}
       </PopoverContent>
