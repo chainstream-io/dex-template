@@ -1,0 +1,44 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        "dist/**",
+        ".next/**",
+        "!.next/cache/**"
+      ],
+      "env": [
+        "NODE_ENV",
+        "SENTRY_AUTH_TOKEN",
+        "GRAPHQL_SERVER_ENDPOINT",
+        "DEX_AGGREGATOR_URL",
+        "MEDIA_TRACK_URL",
+        "CHANNELS_URL",
+        "PREDICT_URL"
+      ]
+    },
+    "dev": {
+      "dependsOn": [
+        "^dev"
+      ],
+      "outputs": [
+        "dist/**",
+        ".next/**",
+        "!.next/cache/**"
+      ]
+    },
+    "lint": {
+      "dependsOn": [
+        "^lint"
+      ]
+    },
+    "lint-fix": {
+      "dependsOn": [
+        "^lint-fix"
+      ]
+    }
+  }
+}
